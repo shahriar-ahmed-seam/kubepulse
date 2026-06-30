@@ -15,7 +15,7 @@ See your cluster **breathe**. Break it **on purpose**. Watch it **heal**.
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0a0e1a?style=for-the-badge&logo=kubernetes)
 
 <a href="https://kubepulse.vercel.app">
-<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1280&q=80" width="100%" alt="KubePulse hero" />
+<img src="docs/hero.jpg" width="100%" alt="KubePulse hero — cinematic Kubernetes console" />
 </a>
 
 </div>
@@ -32,6 +32,22 @@ It ships in two modes from a single codebase:
 - **🔌 Live mode** — point it at the included FastAPI backend to observe and control a **real** Kubernetes cluster via the official Python client, with optional Gemini-powered log analysis.
 
 > The exact same UI runs against both — because everything flows through one data contract.
+
+---
+
+## 📸 Screenshots
+
+<div align="center">
+
+**Cluster Control Room — live pods, metrics, chaos & event stream**
+
+<img src="docs/dashboard.png" width="100%" alt="KubePulse live console" />
+
+**Platform features**
+
+<img src="docs/features.png" width="100%" alt="KubePulse features" />
+
+</div>
 
 ---
 

@@ -21,7 +21,7 @@ export default function Hero({ stats }) {
           src={HERO_4K}
           alt="A dark data center aisle lit with cool blue light"
           className="h-full w-full scale-105 object-cover"
-          fetchpriority="high"
+          fetchPriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-ink-900 via-ink-900/85 to-ink-900/30" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink-900 via-transparent to-ink-900/70" />

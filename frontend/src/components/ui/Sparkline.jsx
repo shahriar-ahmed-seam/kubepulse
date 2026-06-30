@@ -2,6 +2,7 @@ import React from "react";
 
 // Lightweight dependency-free area sparkline.
 export default function Sparkline({ data = [], color = "#22d3ee", height = 40, width = 120, fill = true }) {
+  const id = React.useId();
   if (!data.length) return <div style={{ height }} />;
   const max = Math.max(...data, 1);
   const min = Math.min(...data, 0);
@@ -10,7 +11,6 @@ export default function Sparkline({ data = [], color = "#22d3ee", height = 40, w
   const pts = data.map((v, i) => [i * step, height - ((v - min) / range) * (height - 4) - 2]);
   const line = pts.map((p, i) => `${i === 0 ? "M" : "L"}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(" ");
   const area = `${line} L${width},${height} L0,${height} Z`;
-  const id = React.useId();
 
   return (
     <svg width="100%" height={height} viewBox={`0 0 ${width} ${height}`} preserveAspectRatio="none" className="overflow-visible">

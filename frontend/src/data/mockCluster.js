@@ -164,8 +164,7 @@ export class ClusterSimulator {
       if (p.isNew && now - p.createdAt > 6000) p.isNew = false;
     });
 
-    // Remove terminated pods.
-    const removed = this.pods.filter((p) => p._remove);
+    // Remove terminated pods (their kill event was already logged).
     this.pods = this.pods.filter((p) => !p._remove);
 
     // Reconciliation: recreate pods to match desired replicas (self-healing).
@@ -183,10 +182,6 @@ export class ClusterSimulator {
           this.pushEvent("info", "Self-healing", `Scheduler recreated ${bp.app} pod to restore desired state (${bp.replicas} replicas)`);
         }
       }
-    });
-
-    removed.forEach((p) => {
-      // event already logged on kill
     });
 
     return this.snapshot();
